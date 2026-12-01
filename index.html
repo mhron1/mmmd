@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTN — информатика и веб-разработка</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<a class="logo" href="#home"><span id="lc"></span>MTN</a>
+<button id="burger" aria-label="Меню">☰</button>
+<nav id="nav"><a href="#home">Главная</a><a href="#learn">Обучение</a><a href="#web">HTML/CSS/JS</a><a href="#git">Git</a><a href="#cs">Информатика</a><a href="#pc">Компьютер и Windows</a><a href="#quiz">Квиз</a></nav>
+<input id="q" type="search" placeholder="Поиск по теории…" aria-label="Поиск">
+<select id="theme" aria-label="Тема оформления"><option value="neon">Neon Night</option><option value="matrix">CRT Matrix</option><option value="synth">Synthwave Sunset</option><option value="paper">Pixel Light</option><option value="cafe">Cat Café Pastel</option><option value="amber">Cyber Amber</option></select>
+</header>
+<main>
+<section id="home" class="on">
+<div class="hero"><div id="hc"></div><div><h1>MTN</h1><p style="max-width:460px">Учебный сайт по информатике и веб-разработке для новичков: теория простым языком, примеры, которые можно запускать и менять, Git-тренажёр, визуализации и тесты.</p>
+<div class="row"><a class="btn" href="#learn">Начать с нуля</a><a class="btn" href="#quiz">Пройти квиз</a></div></div>
+<div class="bubble" id="bub">Нажми на кота — он расскажет факт.</div></div>
+<div class="grid" id="cards"></div>
+<h3>Счётчик</h3><p class="card"><b id="cnt"></b></p>
+<h3>Случайный факт</h3><div class="card"><span id="fact">Нажми кнопку.</span><div class="row"><button id="fbtn">Новый факт</button></div></div>
+</section>
+
+<section id="learn"><h2>Обучение и базовые примеры</h2>
+<div class="card"><h3 style="margin-top:0">Маршрут с нуля</h3><ol id="road"></ol></div>
+<h3>HTML + CSS</h3><div class="demo"><div><textarea id="e1" spellcheck="false"></textarea><div class="row"><button data-run="1">Запустить</button><button data-copy="e1">Скопировать</button></div></div><iframe id="f1" sandbox="allow-scripts"></iframe></div>
+<h3>JavaScript</h3><div class="demo"><div><textarea id="e2" spellcheck="false"></textarea><div class="row"><button data-run="2">Запустить</button><button data-copy="e2">Скопировать</button></div></div><pre id="o2">Результат появится здесь</pre></div>
+<h3>Алгоритм (Python-код, результат посчитан)</h3><div class="demo"><div><textarea id="e3" spellcheck="false" readonly></textarea><div class="row"><button data-run="3">Показать результат</button><button data-copy="e3">Скопировать</button></div></div><pre id="o3">Результат появится здесь</pre></div>
+</section>
+
+<section id="web"><h2>HTML, CSS и JavaScript</h2><div class="tabs" id="wt"></div><div id="wb"></div></section>
+
+<section id="git"><h2>Git, GitHub и процесс</h2><div id="gt"></div>
+<h3>Шпаргалка</h3><div id="gc"></div>
+<h3>Тренажёр</h3><div class="card"><div class="row" id="gb"></div><pre id="gs"></pre></div></section>
+
+<section id="cs"><h2>Теория информатики</h2><div id="ct"></div>
+<h3>Конвертер систем счисления</h3><div class="card"><div class="row"><input id="cv" type="text" value="42"><select id="cb"><option value="10">DEC</option><option value="2">BIN</option><option value="8">OCT</option><option value="16">HEX</option></select></div><pre id="co"></pre></div>
+<h3>Таблица истинности</h3><div class="card"><div class="row" id="lb"></div><div id="lt"></div></div>
+<h3>Визуализация сортировки (пузырёк, O(n²))</h3><div class="card"><div class="bars" id="bars"></div><div class="row"><button id="sh">Перемешать</button><button id="ss">Сортировать</button></div></div>
+</section>
+
+<section id="pc"><h2>Компьютер, ЭВМ и Windows</h2>
+<div class="card"><h3 style="margin-top:0">Байт своими руками</h3><p>Нажимай на биты: каждый бит — степень двойки. Так компьютер хранит число или букву.</p><div class="row" id="bits"></div><pre id="bo"></pre></div>
+<h3>Теория</h3><div id="pt"></div></section>
+<section id="quiz"><h2>Мини-квиз</h2><div class="card" id="qz"></div></section>
+</main>
+<footer><div id="fc"></div><div style="text-align:center"><div>Сайт разработал Клипанов Кирилл для индивидуального проекта.</div><div class="row" style="justify-content:center"><a href="https://vk.ru/mhron" target="_blank" rel="noopener">ВК автора</a><a href="https://vk.ru/chpou" target="_blank" rel="noopener">ВК колледжа</a></div></div></footer>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script></body></html>
